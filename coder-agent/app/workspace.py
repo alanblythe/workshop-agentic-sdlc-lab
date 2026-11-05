@@ -14,11 +14,8 @@
 
 """The git workspace the coder agent writes in, and the two tools it needs there.
 
-Runs in the isolated coding environment, not in the ADK serving one -- see
-``pyproject.toml`` in this directory for why they are separate.
-
 Reading, editing and running commands are the Antigravity SDK's job -- see
-``coder.py``. What is left here is everything the SDK has no opinion about:
+``app/agent.py``. What is left here is everything the SDK has no opinion about:
 getting a private repository onto disk at an exact commit, getting the work
 back off again, and knowing how long is left.
 
