@@ -1,5 +1,10 @@
 # Account health scorer
 
+> [!IMPORTANT]
+> Accurate as of 12/1/2026.
+>
+> **Disclaimer:** I work for Google, but this is a personal open-source repository licensed under [Apache-2.0](LICENSE). This is not an officially supported Google product, and it is provided as-is without warranty.
+
 Reads a monthly usage export and reports, per account, a health score, a tier,
 and the reasons behind it.
 
